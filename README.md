@@ -1,6 +1,6 @@
 # 👋 17Andri17 👋
 
-🎓 I’m currently studying Data Science at the Faculty of Mathematics and Information Science, Warsaw University of Technology. </br>
+🎓 I finished Master's in Data Science at the Faculty of Mathematics and Information Science, Warsaw University of Technology. </br>
 🔍 I’m interested in web scraping, data analysis and machine learning. </br>
 🎲 I’m developing an intelligent web scraping platform with automated workflow generation and adaptive data extraction. </br>
 🖥️ I’m working as a ServiceNow Developer at GuideVision. </br></br>
