@@ -1,15 +1,14 @@
 # 👋 17Andri17 👋
 
 🎓 I finished Master's in Data Science at the Faculty of Mathematics and Information Science, Warsaw University of Technology. </br>
-🔍 I’m interested in web scraping, data analysis and machine learning. </br>
-🎲 I’m developing an intelligent web scraping platform with automated workflow generation and adaptive data extraction. </br>
+🚀 I built Scrapient - an intelligent web scraping platform with automated workflow generation and adaptive data extraction: [scrapient.app](https://scrapient.app/). </br>
 🖥️ I’m working as a ServiceNow Developer at GuideVision. </br></br>
 Reach me: <br>
 📧 mateuszandryszak15@gmail.com &nbsp; [![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/mateusz-andryszak-508403269/)
 
 #
 
-### My projects
+### My old projects
 
 [ExamTopics Question Viewer](https://github.com/17Andri17/ExamTopics-Question-Viewer) - A Streamlit web app that lets you scrape view and export exam questions from ExamTopics.com based on a specific exam code
 </br>
